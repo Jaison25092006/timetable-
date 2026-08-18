@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ClassBell</string>
+    <string name="widget_name">Now / Next class</string>
+    <string name="widget_description">Shows the class happening now or the next one up.</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Alarm request codes are rebuilt from scratch on launch; nothing to back up. -->
+    <exclude domain="sharedpref" path="classbell_alarms.xml" />
+</full-backup-content>
